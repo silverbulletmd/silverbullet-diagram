@@ -2,7 +2,7 @@
 name: "Library/silverbullet-diagram/Mermaid"
 tags: meta/library
 ---
-This is a pure [Space Lua](https://silverbullet.md) library that adds [Mermaid](https://mermaid.js.org/) support to SilverBullet. 
+This is a pure [Space Lua](https://silverbullet.md) library that adds [Mermaid](https://mermaid.js.org/) support to SilverBullet.
 
 Mermaid is a powerful graph rendering library, often used to render graphs like this using `mermaid` fenced code blocks:
 ```mermaid
@@ -135,7 +135,7 @@ Everything works out of the box, but you can override the defaults via Space Lua
 config.set("mermaid", {
   -- ESM URL imported when no local bundle is installed (default: esm.sh).
   -- Also the URL the "Download bundle for offline use" command fetches from:
-  cdnUrl = "https://esm.sh/mermaid@11.4.0?bundle",
+  cdnUrl = "https://esm.sh/mermaid@12.4.1?bundle",
   -- Space path the offline bundle is written to / loaded from:
   bundlePath = "Library/silverbullet-diagram/mermaid.bundle.js",
 })
@@ -149,7 +149,7 @@ All keys are optional. By default diagrams load from `cdnUrl`; once a bundle exi
 mermaid = mermaid or {}
 
 local MERMAID_DEFAULTS = {
-  cdnUrl = "https://esm.sh/mermaid@11.4.0?bundle",
+  cdnUrl = "https://esm.sh/mermaid@12.4.1?bundle",
   bundlePath = "Library/silverbullet-diagram/mermaid.bundle.js",
 }
 

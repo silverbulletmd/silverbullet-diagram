@@ -8,7 +8,7 @@ It gives you two ways to draw diagrams:
 
 More details in the library itself: Mermaid.md
 
-Requires: SilverBullet 2.10+ (or edge, as 2.10 is not yet released at the time of this writing).
+Requires: SilverBullet 2.10+.
 
 # Installation
 Open the SilverBullet "Library Manager" and install via the URI: `github:silverbulletmd/silverbullet-diagram/Mermaid.md`
