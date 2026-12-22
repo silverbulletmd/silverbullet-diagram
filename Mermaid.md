@@ -225,7 +225,9 @@ local function renderElements(elements, known, indent, lines)
     elseif kind == "classDef" then
       lines[#lines+1] = indent .. "classDef " .. el.name .. " " .. styleString(el.style) .. ";"
     elseif kind == "click" then
-      lines[#lines+1] = indent .. "click " .. safeId(el.id) .. " call __sbNav(" .. escapeLabel(el.target) .. ")"
+      -- Mermaid ends the callback arguments at the first ")", even inside quotes.
+      local target = string.gsub(el.target, "%)", "#41;")
+      lines[#lines+1] = indent .. "click " .. safeId(el.id) .. " call __sbNav(" .. escapeLabel(target) .. ")"
     elseif kind == "raw" then
       lines[#lines+1] = indent .. el.text
     else
